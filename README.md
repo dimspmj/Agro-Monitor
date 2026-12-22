@@ -9,7 +9,7 @@
 
 ---
 
-## 📺 Antarmuka Dashboard Layar
+## Antarmuka Dashboard Layar
 
 Berikut adalah tampilan antarmuka (UI) pada layar TFT saat sistem beroperasi secara real-time:
 
